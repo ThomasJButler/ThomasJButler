@@ -48,3 +48,4 @@ You stay in Wonderland, and I show you how deep the rabbit hole goes: [my AI pro
 The story ends. You wake up at [thomasjbutler.me](https://thomasjbutler.me) and believe whatever you want to believe.
 
 </details>
+<!-- TB was here 2026 -->
