@@ -33,15 +33,6 @@ Also every day: LangChain, LangGraph, Ollama, Claude Code, DuckDB, Pinecone, Spl
 Worked with: .NET and C#, Node.js, Django, PostgreSQL, MongoDB, AWS, Azure, HubSpot, Umbraco, scikit-learn.
 
 <details>
-<summary><img src="assets/pill-red.svg" width="56" alt=""> <b>Take the red pill</b></summary>
-<br>
-<p align="center"><img src="assets/rabbit-hole.svg" width="320" alt="Rings of green code falling inward round a small white rabbit"></p>
-
-You stay in Wonderland, and I show you how deep the rabbit hole goes: [my AI projects](https://agenticaiprojectsportfolio.vercel.app/) and [my personal site](https://thomasjbutler.github.io).
-
-</details>
-
-<details>
 <summary><img src="assets/pill-blue.svg" width="56" alt=""> <b>Take the blue pill</b></summary>
 <br>
 
