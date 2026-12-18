@@ -32,11 +32,4 @@ Also every day: LangChain, LangGraph, Ollama, Claude Code, DuckDB, Pinecone, Spl
 
 Worked with: .NET and C#, Node.js, Django, PostgreSQL, MongoDB, AWS, Azure, HubSpot, Umbraco, scikit-learn.
 
-<details>
-<summary><img src="assets/pill-blue.svg" width="56" alt=""> <b>Take the blue pill</b></summary>
-<br>
-
-The story ends. You wake up at [thomasjbutler.me](https://thomasjbutler.me) and believe whatever you want to believe.
-
-</details>
 <!-- TB was here 2026 -->
